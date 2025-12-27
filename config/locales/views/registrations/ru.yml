@@ -1,0 +1,25 @@
+---
+ru:
+  helpers:
+    label:
+      user:
+        invite_code: Код приглашения
+    submit:
+      user:
+        create: Продолжить
+  registrations:
+    create:
+      failure: Возникла проблема при регистрации.
+      invalid_invite_code: Неверный код приглашения, пожалуйста, попробуйте снова.
+      success: Вы успешно зарегистрировались.
+    new:
+      invitation_message: "%{inviter} пригласил вас присоединиться как %{role}"
+      join_family_title: Присоединиться к %{family}
+      role_admin: администратор
+      role_member: участник
+      submit: Создать учётную запись
+      title: Создайте вашу учётную запись
+      welcome_body: Для начала вы должны зарегистрировать новую учётную запись. Затем вы
+        сможете настроить дополнительные параметры в приложении.
+      welcome_title: Добро пожаловать в самостоятельно размещённый Maybe!
+      password_placeholder: Введите ваш пароль

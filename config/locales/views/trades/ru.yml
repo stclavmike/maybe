@@ -1,0 +1,38 @@
+---
+ru:
+  trades:
+    form:
+      account: Счёт для перевода (необязательно)
+      account_prompt: Поиск счёта
+      amount: Сумма
+      holding: Тикер
+      price: Цена за акцию
+      qty: Количество
+      submit: Добавить транзакцию
+      ticker_placeholder: AAPL
+      type: Тип
+    header:
+      buy: Покупка
+      current_market_price_label: Текущая рыночная цена
+      overview: Обзор
+      purchase_price_label: Цена покупки
+      purchase_qty_label: Количество при покупке
+      sell: Продажа
+      symbol_label: Символ
+      total_return_label: Нереализованная прибыль/убыток
+    new:
+      title: Новая транзакция
+    show:
+      additional: Дополнительно
+      cost_per_share_label: Стоимость за акцию
+      date_label: Дата
+      delete: Удалить
+      delete_subtitle: Это действие нельзя отменить
+      delete_title: Удалить сделку
+      details: Детали
+      exclude_subtitle: Эта сделка не будет включена в отчёты и расчёты
+      exclude_title: Исключить из аналитики
+      note_label: Заметка
+      note_placeholder: Добавьте любые дополнительные заметки здесь...
+      quantity_label: Количество
+      settings: Настройки

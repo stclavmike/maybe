@@ -4,6 +4,15 @@ en:
     changelog:
       title: What's new
     dashboard:
+      welcome_back: Welcome back, %{name}
+      financial_overview: Here's what's happening with your finances
+      new: New
+      shutdown_notice:
+        title: We've made a tough decision to shut down the hosted version of Maybe. Here's what's happening next
+        read_why: Read why we're doing this here
+        full_refund: You will be refunded in full.
+        export_data: You have until July 31, 2025 to export your data. You can do that
+        here: here
       net_worth_chart:
         data_not_available: Data not available for the selected period
         title: Net Worth

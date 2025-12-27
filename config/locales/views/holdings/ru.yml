@@ -1,0 +1,37 @@
+---
+ru:
+  holdings:
+    cash:
+      brokerage_cash: Брокерские средства
+    destroy:
+      success: Позиция удалена
+    holding:
+      per_share: за акцию
+      shares: "%{qty} акций"
+    index:
+      average_cost: Средняя стоимость
+      holdings: Позиции
+      name: Название
+      new_holding: Новая транзакция
+      no_holdings: Нет позиций для отображения.
+      return: Общая доходность
+      weight: Вес
+    missing_price_tooltip:
+      description: У этой инвестиции отсутствуют значения, и мы не смогли рассчитать
+        её доходность или стоимость.
+      missing_data: Отсутствуют данные
+    show:
+      avg_cost_label: Средняя стоимость
+      current_market_price_label: Текущая рыночная цена
+      delete: Удалить
+      delete_subtitle: Это удалит позицию и все связанные сделки на этом счёте.
+        Это действие нельзя отменить.
+      delete_title: Удалить позицию
+      history: История
+      overview: Обзор
+      portfolio_weight_label: Вес в портфеле
+      settings: Настройки
+      ticker_label: Тикер
+      trade_history_entry: "%{qty} акций %{security} по %{price}"
+      total_return_label: Общая доходность
+      unknown: Неизвестно

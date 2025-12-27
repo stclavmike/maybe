@@ -1,0 +1,40 @@
+---
+ru:
+  layouts:
+    application:
+      nav:
+        home: Главная
+        transactions: Транзакции
+        budgets: Бюджеты
+        assistant: Ассистент
+      trial:
+        free_trial: Бесплатный пробный период
+        days_remaining: осталось дней
+        upgrade: Обновить
+      sidebar:
+        missing_data: Отсутствуют исторические данные
+        missing_data_description: Maybe использует Synth API для получения исторических курсов валют, цен ценных бумаг и многого другого. Эти данные необходимы для расчёта точных исторических балансов счетов.
+        add_synth_key: Добавьте ваш Synth API ключ здесь.
+        assets: Активы
+        debts: Долги
+        all: Все
+        new_asset: Новый актив
+        new_debt: Новый долг
+        new_account: Новый счёт
+      user_menu:
+        version: Версия
+        settings: Настройки
+        changelog: Список изменений
+        feedback: Обратная связь
+        contact: Связаться
+        log_out: Выйти
+    auth:
+      existing_account: Уже есть учётная запись?
+      no_account: Впервые в Maybe?
+      sign_in: Войти
+      sign_up: Создать учётную запись
+      your_account: Ваша учётная запись
+    shared:
+      footer:
+        privacy_policy: Политика конфиденциальности
+        terms_of_service: Условия использования

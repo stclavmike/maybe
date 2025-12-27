@@ -1,0 +1,66 @@
+---
+ru:
+  accounts:
+    account:
+      troubleshoot: Устранение неполадок
+    chart:
+      data_not_available: Данные недоступны за выбранный период
+    create:
+      success: "Счёт %{type} создан"
+    destroy:
+      success: "Счёт %{type} запланирован к удалению"
+    empty:
+      empty_message: Добавьте счёт через подключение, импорт или ручной ввод.
+      new_account: Новый счёт
+      no_accounts: Счетов пока нет
+    form:
+      balance: Текущий баланс
+      name_label: Название счёта
+      name_placeholder: Пример названия счёта
+    index:
+      accounts: Счета
+      manual_accounts:
+        other_accounts: Другие счета
+      new_account: Новый счёт
+      sync: Синхронизировать все
+    new:
+      import_accounts: Импортировать счета
+      method_selector:
+        connected_entry: Связать счёт
+        connected_entry_eu: Связать европейский счёт
+        manual_entry: Ввести баланс счёта
+        title: Как вы хотите добавить его?
+      title: Что вы хотите добавить?
+    show:
+      activity:
+        amount: Сумма
+        balance: Баланс
+        date: Дата
+        entries: записи
+        entry: запись
+        new: Новая
+        new_balance: Новый баланс
+        new_transaction: Новая транзакция
+        no_entries: Записи не найдены
+        title: Активность
+      chart:
+        balance: Баланс
+        owed: Задолженность
+      menu:
+        confirm_accept: Удалить "%{name}"
+        confirm_body_html: "<p>Удалив этот счёт, вы сотрёте его историю баланса,
+          что повлияет на различные аспекты вашего общего счёта. Это действие
+          напрямую повлияет на расчёты вашего чистого состояния и графики
+          счетов.</p><br /> <p>После удаления невозможно будет восстановить
+          информацию о счёте, так как вам нужно будет добавить его как новый счёт.</p>"
+        confirm_title: Удалить счёт?
+        edit: Редактировать
+        import: Импортировать транзакции
+        manage: Управление счетами
+    update:
+      success: "Счёт %{type} обновлён"
+  email_confirmations:
+    new:
+      invalid_token: Неверная или просроченная ссылка подтверждения.
+      success_login: Ваш email подтверждён. Пожалуйста, войдите с новым email
+        адресом.
