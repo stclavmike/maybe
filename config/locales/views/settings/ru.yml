@@ -1,0 +1,97 @@
+---
+ru:
+  settings:
+    billings:
+      show:
+        page_title: Биллинг
+        subscription_subtitle: Обновите вашу подписку и платёжные данные
+        subscription_title: Управление подпиской
+    preferences:
+      show:
+        country: Страна
+        currency: Валюта
+        date_format: Формат даты
+        general_subtitle: Настройте ваши предпочтения
+        general_title: Основные
+        default_period: Период по умолчанию
+        language: Язык
+        page_title: Предпочтения
+        theme_dark: Тёмная
+        theme_light: Светлая
+        theme_subtitle: Выберите предпочитаемую тему для приложения
+        theme_system: Системная
+        theme_title: Тема
+        timezone: Часовой пояс
+    profiles:
+      destroy:
+        cannot_remove_self: Вы не можете удалить себя из учётной записи.
+        member_removal_failed: Возникла проблема при удалении участника.
+        member_removed: Участник успешно удалён.
+        not_authorized: У вас нет прав на удаление участников.
+      show:
+        confirm_delete:
+          body: Вы уверены, что хотите навсегда удалить вашу учётную запись? Это действие
+            необратимо.
+          title: Удалить учётную запись?
+        confirm_reset:
+          body: Вы уверены, что хотите сбросить вашу учётную запись? Это удалит все ваши счета, категории, продавцов, теги и другие данные. Это действие нельзя отменить.
+          title: Сбросить учётную запись?
+        confirm_remove_invitation:
+          body: Вы уверены, что хотите удалить приглашение для %{email}?
+          title: Удалить приглашение
+        confirm_remove_member:
+          body: Вы уверены, что хотите удалить %{name} из вашей учётной записи?
+          title: Удалить участника
+        danger_zone_title: Опасная зона
+        delete_account: Удалить учётную запись
+        delete_account_warning: Удаление вашей учётной записи навсегда удалит все
+          ваши данные и не может быть отменено.
+        reset_account: Сбросить учётную запись
+        reset_account_warning: Сброс вашей учётной записи удалит все ваши счета, категории, продавцов, теги и другие данные, но сохранит вашу пользовательскую учётную запись.
+        email: Email
+        first_name: Имя
+        household_form_input_placeholder: Введите название домохозяйства
+        household_form_label: Название домохозяйства
+        household_subtitle: Пригласите членов семьи, партнёров и других людей. Приглашённые
+          могут войти в ваше домохозяйство и получить доступ к вашим общим счетам.
+        household_title: Домохозяйство
+        invitation_link: Ссылка-приглашение
+        invite_member: Добавить участника
+        last_name: Фамилия
+        page_title: Учётная запись
+        pending: В ожидании
+        profile_subtitle: Настройте, как вы отображаетесь в Maybe
+        profile_title: Профиль
+        remove_invitation: Удалить приглашение
+        remove_member: Удалить участника
+        save: Сохранить
+    securities:
+      show:
+        page_title: Безопасность
+    settings_nav:
+      accounts_label: Счета
+      api_key_label: API ключ
+      billing_label: Биллинг
+      categories_label: Категории
+      feedback_label: Обратная связь
+      general_section_title: Основные
+      imports_label: Импорты
+      logout: Выйти
+      merchants_label: Продавцы
+      other_section_title: Ещё
+      preferences_label: Предпочтения
+      profile_label: Учётная запись
+      rules_label: Правила
+      security_label: Безопасность
+      self_hosting_label: Самостоятельное размещение
+      tags_label: Теги
+      transactions_section_title: Транзакции
+      whats_new_label: Что нового
+    settings_nav_link_large:
+      next: Далее
+      previous: Назад
+    user_avatar_field:
+      accepted_formats: JPG или PNG. Максимум 5МБ.
+      choose: Загрузить фото
+      choose_label: (необязательно)
+      change: Изменить фото

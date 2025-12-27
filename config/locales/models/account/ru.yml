@@ -1,0 +1,21 @@
+---
+ru:
+  activerecord:
+    attributes:
+      account:
+        balance: Баланс
+        currency: Валюта
+        family: Семья
+        family_id: Семья
+        name: Название
+        subtype: Подтип
+    models:
+      account: Счёт
+      account/credit: Кредитная карта
+      account/depository: Банковский счёт
+      account/investment: Инвестиция
+      account/loan: Кредит
+      account/other_asset: Прочие активы
+      account/other_liability: Прочие обязательства
+      account/property: Недвижимость
+      account/vehicle: Транспортное средство

@@ -1,0 +1,157 @@
+ru:
+  activerecord:
+    attributes:
+      doorkeeper/application:
+        name: 'Название'
+        redirect_uri: 'URI перенаправления'
+    errors:
+      models:
+        doorkeeper/application:
+          attributes:
+            redirect_uri:
+              fragment_present: 'не может содержать фрагмент.'
+              invalid_uri: 'должен быть правильным URI.'
+              unspecified_scheme: 'должен указывать схему.'
+              relative_uri: 'должен быть абсолютным URI.'
+              secured_uri: 'должен быть HTTPS/SSL URI.'
+              forbidden_uri: 'запрещен сервером.'
+            scopes:
+              not_match_configured: "не соответствует настроенному на сервере."
+
+  doorkeeper:
+    applications:
+      confirmations:
+        destroy: 'Вы уверены?'
+      buttons:
+        edit: 'Редактировать'
+        destroy: 'Удалить'
+        submit: 'Отправить'
+        cancel: 'Отмена'
+        authorize: 'Авторизовать'
+      form:
+        error: 'Упс! Проверьте форму на наличие ошибок'
+      help:
+        confidential: 'Приложение будет использоваться там, где секрет клиента может храниться конфиденциально. Нативные мобильные приложения и одностраничные приложения считаются неконфиденциальными.'
+        redirect_uri: 'Используйте одну строку для каждого URI'
+        blank_redirect_uri: "Оставьте пустым, если вы настроили провайдер на использование учетных данных клиента, учетных данных владельца ресурса или любого другого типа гранта, не требующего URI перенаправления."
+        scopes: 'Разделяйте области пробелами. Оставьте пустым для использования областей по умолчанию.'
+      edit:
+        title: 'Редактировать приложение'
+      index:
+        title: 'Ваши приложения'
+        new: 'Новое приложение'
+        name: 'Название'
+        callback_url: 'URL обратного вызова'
+        confidential: 'Конфиденциально?'
+        actions: 'Действия'
+        confidentiality:
+          'yes': 'Да'
+          'no': 'Нет'
+      new:
+        title: 'Новое приложение'
+      show:
+        title: 'Приложение: %{name}'
+        application_id: 'UID'
+        secret: 'Секрет'
+        secret_hashed: 'Секрет хешированный'
+        scopes: 'Области'
+        confidential: 'Конфиденциально'
+        callback_urls: 'URL обратного вызова'
+        actions: 'Действия'
+        not_defined: 'Не определено'
+
+    authorizations:
+      buttons:
+        authorize: 'Авторизовать'
+        deny: 'Отклонить'
+      error:
+        title: 'Произошла ошибка'
+      new:
+        title: 'Требуется авторизация'
+        prompt: 'Авторизовать %{client_name} использовать вашу учетную запись?'
+        able_to: 'Это приложение сможет'
+      show:
+        title: 'Код авторизации'
+      form_post:
+        title: 'Отправить эту форму'
+
+    authorized_applications:
+      confirmations:
+        revoke: 'Вы уверены?'
+      buttons:
+        revoke: 'Отозвать'
+      index:
+        title: 'Ваши авторизованные приложения'
+        application: 'Приложение'
+        created_at: 'Создано'
+        date_format: '%d.%m.%Y %H:%M:%S'
+
+    pre_authorization:
+      status: 'Предварительная авторизация'
+
+    errors:
+      messages:
+        # Common error messages
+        invalid_request:
+          unknown: 'В запросе отсутствует обязательный параметр, включено неподдерживаемое значение параметра или запрос некорректен.'
+          missing_param: 'Отсутствует обязательный параметр: %{value}.'
+          request_not_authorized: 'Запрос должен быть авторизован. Обязательный параметр для авторизации запроса отсутствует или недействителен.'
+          invalid_code_challenge: 'Требуется код проверки.'
+        invalid_redirect_uri: "Запрошенный URI перенаправления некорректен или не соответствует URI перенаправления клиента."
+        unauthorized_client: 'Клиент не авторизован для выполнения этого запроса с использованием этого метода.'
+        access_denied: 'Владелец ресурса или сервер авторизации отклонил запрос.'
+        invalid_scope: 'Запрошенная область недействительна, неизвестна или некорректна.'
+        invalid_code_challenge_method:
+          zero: 'Сервер авторизации не поддерживает PKCE, так как нет принятых значений code_challenge_method.'
+          one: 'code_challenge_method должен быть %{challenge_methods}.'
+          few: 'code_challenge_method должен быть одним из %{challenge_methods}.'
+          many: 'code_challenge_method должен быть одним из %{challenge_methods}.'
+          other: 'code_challenge_method должен быть одним из %{challenge_methods}.'
+        server_error: 'Сервер авторизации столкнулся с неожиданной ошибкой, которая помешала выполнить запрос.'
+        temporarily_unavailable: 'Сервер авторизации в настоящее время не может обработать запрос из-за временной перегрузки или обслуживания сервера.'
+
+        # Configuration error messages
+        credential_flow_not_configured: 'Поток учетных данных владельца ресурса не удался из-за того, что Doorkeeper.configure.resource_owner_from_credentials не настроен.'
+        resource_owner_authenticator_not_configured: 'Поиск владельца ресурса не удался из-за того, что Doorkeeper.configure.resource_owner_authenticator не настроен.'
+        admin_authenticator_not_configured: 'Доступ к панели администратора запрещен из-за того, что Doorkeeper.configure.admin_authenticator не настроен.'
+
+        # Access grant errors
+        unsupported_response_type: 'Сервер авторизации не поддерживает этот тип ответа.'
+        unsupported_response_mode: 'Сервер авторизации не поддерживает этот режим ответа.'
+
+        # Access token errors
+        invalid_client: 'Аутентификация клиента не удалась из-за неизвестного клиента, отсутствия аутентификации клиента или неподдерживаемого метода аутентификации.'
+        invalid_grant: 'Предоставленный грант авторизации недействителен, истек, был отозван, не соответствует URI перенаправления, используемому в запросе авторизации, или был выдан другому клиенту.'
+        unsupported_grant_type: 'Тип гранта авторизации не поддерживается сервером авторизации.'
+
+        invalid_token:
+          revoked: "Токен доступа был отозван"
+          expired: "Токен доступа истек"
+          unknown: "Токен доступа недействителен"
+        revoke:
+          unauthorized: "У вас нет прав на отзыв этого токена"
+
+        forbidden_token:
+          missing_scope: 'Доступ к этому ресурсу требует область "%{oauth_scopes}".'
+
+    flash:
+      applications:
+        create:
+          notice: 'Приложение создано.'
+        destroy:
+          notice: 'Приложение удалено.'
+        update:
+          notice: 'Приложение обновлено.'
+      authorized_applications:
+        destroy:
+          notice: 'Приложение отозвано.'
+
+    layouts:
+      admin:
+        title: 'Doorkeeper'
+        nav:
+          oauth2_provider: 'OAuth2 провайдер'
+          applications: 'Приложения'
+          home: 'Главная'
+      application:
+        title: 'Требуется авторизация OAuth'

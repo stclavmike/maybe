@@ -1,0 +1,7 @@
+---
+ru:
+  cryptos:
+    edit:
+      edit: Редактировать %{account}
+    new:
+      title: Введите баланс счёта

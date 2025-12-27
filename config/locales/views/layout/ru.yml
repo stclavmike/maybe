@@ -1,0 +1,13 @@
+---
+ru:
+  layouts:
+    auth:
+      existing_account: Уже есть учётная запись?
+      no_account: Впервые в Maybe?
+      sign_in: Войти
+      sign_up: Создать учётную запись
+      your_account: Ваша учётная запись
+    shared:
+      footer:
+        privacy_policy: Политика конфиденциальности
+        terms_of_service: Условия использования

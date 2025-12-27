@@ -1,0 +1,14 @@
+---
+ru:
+  pages:
+    changelog:
+      title: Что нового
+    dashboard:
+      net_worth_chart:
+        data_not_available: Данные недоступны за выбранный период
+        title: Чистое состояние
+      no_account_empty_state:
+        new_account: Новый счёт
+        no_account_subtitle: Так как счета ещё не добавлены, нет данных для
+          отображения. Добавьте ваши первые счета, чтобы начать просматривать данные дашборда.
+        no_account_title: Счетов пока нет
